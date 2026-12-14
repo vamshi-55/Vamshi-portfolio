@@ -1463,3 +1463,24 @@ textarea.form-input::-webkit-resizer { display: none; }
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
+
+
+/* Keep the full profile name visible in the sidebar on wide screens */
+@media (min-width: 1250px) {
+  .info-content {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    text-align: center;
+  }
+
+  .info-content .name {
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    text-align: center;
+    line-height: 1.35;
+    max-width: 100%;
+    font-size: clamp(16px, 1.45vw, 21px);
+  }
+}
